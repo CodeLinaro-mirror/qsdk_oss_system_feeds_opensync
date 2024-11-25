@@ -9,7 +9,7 @@ new file mode 100644
 index 0000000..c75aac7
 --- /dev/null
 +++ b/src/platform/qca/kconfig/targets/base_qca_spf_12.x_miami
-@@ -0,0 +4 @@
+@@ -0,0 +1,4 @@
 +#
 +# Copyright (c) 2024, Qualcomm Innovation Center, Inc. All rights reserved.
 +# SPDX-License-Identifier: ISC

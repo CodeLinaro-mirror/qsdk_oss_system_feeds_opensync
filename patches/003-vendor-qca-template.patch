@@ -351,10 +351,11 @@ new file mode 100644
 index 0000000..9b618f8
 --- /dev/null
 +++ b/src/vendor/qca-template/src/lib/target/inc/target_MIAMI_PEBBLE.h
-@@ -0,0 +1,60 @@
-+#
-+# Copyright (c) 2024, Qualcomm Innovation Center, Inc. All rights reserved.
-+# SPDX-License-Identifier: ISC
+@@ -0,0 +1,61 @@
++/*
++* Copyright (c) 2024, Qualcomm Innovation Center, Inc. All rights reserved.
++* SPDX-License-Identifier: ISC
++*/
 +#ifndef TARGET_MIAMI_PEBBLE_H_INCLUDED
 +#define TARGET_MIAMI_PEBBLE_H_INCLUDED
 +
@@ -417,10 +418,11 @@ new file mode 100644
 index 0000000..85ee2d9
 --- /dev/null
 +++ b/src/vendor/qca-template/src/lib/target/inc/target_MIAMI_WAIKIKI.h
-@@ -0,0 +1,60 @@
-+#
-+# Copyright (c) 2024, Qualcomm Innovation Center, Inc. All rights reserved.
-+# SPDX-License-Identifier: ISC
+@@ -0,0 +1,61 @@
++/*
++* Copyright (c) 2024, Qualcomm Innovation Center, Inc. All rights reserved.
++* SPDX-License-Identifier: ISC
++*/
 +#ifndef TARGET_MIAMI_WAIKIKI_H_INCLUDED
 +#define TARGET_MIAMI_WAIKIKI_H_INCLUDED
 +
