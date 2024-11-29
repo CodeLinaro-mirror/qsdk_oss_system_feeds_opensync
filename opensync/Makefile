@@ -39,7 +39,7 @@ OPENSYNC_DEVSHELL ?= n
 OPENSYNC_DEPS := $(foreach X,$(OPENSYNC_DEPS),+$(X))
 PKG_BUILD_DIR := $(BUILD_DIR)/$(PKG_NAME)-$(PKG_VERSION)
 
-PKG_BUILD_DEPENDS:=protobuf-c/host python3-kconfiglib/host python3-pydot/host python3-pyparsing/host python3-jinja2/host
+PKG_BUILD_DEPENDS:=protobuf-c/host python3-kconfiglib/host python3-pydot/host python-pyparsing/host python-jinja2/host
 PKG_BUILD_DEPENDS+=openvswitch/host
 
 define Package/opensync
