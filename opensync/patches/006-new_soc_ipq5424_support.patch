@@ -8,7 +8,7 @@ Index: opensync-6.4/src/platform/qca/kconfig/targets/base_ipq54xx
 ===================================================================
 --- /dev/null
 +++ opensync-6.4/src/platform/qca/kconfig/targets/base_ipq54xx
-@@ -0,0 +4 @@
+@@ -0,0 +1,4 @@
 +#
 +# Copyright (c) 2024, Qualcomm Innovation Center, Inc. All rights reserved.
 +# SPDX-License-Identifier: ISC
@@ -65,10 +65,11 @@ Index: opensync-6.4/src/vendor/qca-template/src/lib/target/inc/target_IPQ5424_RD
 ===================================================================
 --- /dev/null
 +++ opensync-6.4/src/vendor/qca-template/src/lib/target/inc/target_IPQ5424_RDP466.h
-@@ -0,0 +1,60 @@
-+#
-+# Copyright (c) 2024, Qualcomm Innovation Center, Inc. All rights reserved.
-+# SPDX-License-Identifier: ISC
+@@ -0,0 +1,61 @@
++/*
++* Copyright (c) 2024, Qualcomm Innovation Center, Inc. All rights reserved.
++* SPDX-License-Identifier: ISC
++*/
 +#ifndef TARGET_IPQ5424_RDP466_H_INCLUDED
 +#define TARGET_IPQ5424_RDP466_H_INCLUDED
 +
