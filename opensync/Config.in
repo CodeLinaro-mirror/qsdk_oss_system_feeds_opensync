@@ -22,7 +22,7 @@ config OPENSYNC_SRC
     default ""
 
 config OPENSYNC_SUPPORTED
-    string "OpenSync config to enable Opensync-patches"
+    bool "OpenSync config to enable Opensync-patches"
     default y
 
 endmenu
