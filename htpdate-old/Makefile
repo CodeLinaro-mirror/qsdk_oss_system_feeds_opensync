@@ -27,6 +27,8 @@ define Package/htpdate-old/description
 	computer synchronized.
 endef
 
+TARGET_CFLAGS += -fpie -fPIC -pie
+
 define Build/Prepare
 	tar --strip-components=1 -xvjf $(DL_DIR)/$(PKG_SOURCE) -C $(PKG_BUILD_DIR)
 	$(Build/Prepare/Default)
