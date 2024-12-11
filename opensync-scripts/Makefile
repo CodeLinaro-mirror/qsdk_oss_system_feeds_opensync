@@ -28,8 +28,9 @@ endef
 
 define Package/opensync-scripts/install
 	$(INSTALL_DIR) $(1)/etc/config
-	$(CP) ./files/00-osyncdump $(1)/etc/hotplug.d/osyncdump
 	$(CP) ./files/osyncdump.conf $(1)/etc/config/osyncdump
+	$(INSTALL_DIR) $(1)/etc/hotplug.d
+	$(CP) ./files/00-osyncdump $(1)/etc/hotplug.d/osyncdump
 	$(INSTALL_BIN) ./files/01-preboot $(1)/etc/hotplug.d/osyncdump
 endef
 
