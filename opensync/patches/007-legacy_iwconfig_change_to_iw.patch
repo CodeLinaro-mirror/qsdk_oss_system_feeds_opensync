@@ -200,32 +200,6 @@ Index: opensync-6.4/src/platform/qca/rootfs/common/INSTALL_PREFIX/scripts/stop.d
  }
  
  destroy_all() {
-Index: opensync-6.4/src/vendor/qca-template/rootfs/kconfig/OPENSYNC_LEGACY_FIREWALL/INSTALL_PREFIX/bin/iptables_cmd.sh
-===================================================================
---- opensync-6.4.orig/src/vendor/qca-template/rootfs/kconfig/OPENSYNC_LEGACY_FIREWALL/INSTALL_PREFIX/bin/iptables_cmd.sh
-+++ opensync-6.4/src/vendor/qca-template/rootfs/kconfig/OPENSYNC_LEGACY_FIREWALL/INSTALL_PREFIX/bin/iptables_cmd.sh
-@@ -19,8 +19,8 @@ iptables_boot()
- {
-     log "Setting default IPv4 policies"
-     # Set default policies
--    iptables -P INPUT DROP
--    iptables -P FORWARD DROP
-+    iptables -P INPUT ACCEPT
-+    iptables -P FORWARD ACCEPT
-     # OUTPUT should be gradually moved to the DROP policy as we tighten the
-     # security. For now leave them open, we don't want to lock pods out
-     iptables -P OUTPUT ACCEPT
-@@ -105,8 +105,8 @@ ip6tables_boot()
- {
-     log "Setting default IPv6 policies"
-     # Set default policies
--    ip6tables -P INPUT DROP
--    ip6tables -P FORWARD DROP
-+    ip6tables -P INPUT ACCEPT
-+    ip6tables -P FORWARD ACCEPT
-     ip6tables -P OUTPUT ACCEPT
- 
-     # Flush all other rules
 Index: opensync-6.4/src/vendor/qca-template/build/qsdk.mk
 ===================================================================
 --- opensync-6.4.orig/src/vendor/qca-template/build/qsdk.mk
